@@ -47,9 +47,42 @@
         <div id="resultSection" style="display: none;">
             <div class="result-box">
                 <div class="result-icon">✨</div>
-                <h2>ผลลัพธ์</h2>
-                <div class="coin-count" id="coinCount">0</div>
-                <p class="result-text">เหรียญ</p>
+                <h2>ผลลัพธ์การตรวจจับ</h2>
+                
+                <!-- รูปที่มีกรอบ -->
+                <div class="result-image-box">
+                    <img id="resultImage" src="" alt="Result">
+                </div>
+                
+                <!-- มูลค่ารวม -->
+                <div class="total-value">
+                    <span class="value-label">💰 มูลค่ารวม</span>
+                    <div class="value-amount" id="totalValue">0</div>
+                    <span class="value-unit">บาท</span>
+                </div>
+                
+                <!-- รายละเอียดเหรียญ -->
+                <div class="coin-breakdown">
+                    <h3>🪙 รายละเอียดเหรียญ</h3>
+                    <div class="coin-items">
+                        <div class="coin-item" id="coin1baht">
+                            <span class="coin-emoji">🟡</span>
+                            <span class="coin-label">1 บาท</span>
+                            <span class="coin-count">0 เหรียญ</span>
+                        </div>
+                        <div class="coin-item" id="coin5baht">
+                            <span class="coin-emoji">⚪</span>
+                            <span class="coin-label">5 บาท</span>
+                            <span class="coin-count">0 เหรียญ</span>
+                        </div>
+                        <div class="coin-item" id="coin10baht">
+                            <span class="coin-emoji">🟠</span>
+                            <span class="coin-label">10 บาท</span>
+                            <span class="coin-count">0 เหรียญ</span>
+                        </div>
+                    </div>
+                </div>
+                
                 <button class="btn-reset" onclick="resetPage()">
                     🔄 นับใหม่อีกครั้ง
                 </button>
