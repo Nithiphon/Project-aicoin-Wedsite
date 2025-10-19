@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🪙 ระบบนับเหรียญอัตโนมัติ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🪙 ระบบนับเหรียญอัตโนมัติ</h1>
+            <p class="subtitle">ใช้ AI ตรวจจับและนับเหรียญจากรูปภาพ</p>
+        </header>
+
+        <!-- Upload Section -->
+        <div class="upload-section">
+            <div class="upload-box" id="uploadBox">
+                <input type="file" id="imageInput" accept="image/*" hidden>
+                <div class="upload-content">
+                    <div class="upload-icon">📤</div>
+                    <h3>เลือกรูปภาพเหรียญ</h3>
+                    <p>รองรับไฟล์ JPG, PNG, JPEG</p>
+                    <button class="btn-select" onclick="document.getElementById('imageInput').click()">
+                        เลือกไฟล์
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Preview Section -->
+        <div id="previewSection" style="display: none;">
+            <h3>🖼️ ภาพที่เลือก:</h3>
+            <div class="preview-box">
+                <img id="previewImage" src="" alt="Preview">
+            </div>
+            <button class="btn-detect" onclick="detectCoins()">
+                <span id="btnText">🔍 เริ่มนับเหรียญ</span>
+                <span id="btnLoading" style="display: none;">
+                    <span class="spinner"></span> กำลังประมวลผล...
+                </span>
+            </button>
+        </div>
+
+        <!-- Result Section -->
+        <div id="resultSection" style="display: none;">
+            <div class="result-box">
+                <div class="result-icon">✨</div>
+                <h2>ผลลัพธ์</h2>
+                <div class="coin-count" id="coinCount">0</div>
+                <p class="result-text">เหรียญ</p>
+                <button class="btn-reset" onclick="resetPage()">
+                    🔄 นับใหม่อีกครั้ง
+                </button>
+            </div>
+        </div>
+
+        <!-- Error Section -->
+        <div id="errorSection" style="display: none;">
+            <div class="error-box">
+                <div class="error-icon">⚠️</div>
+                <h3>เกิดข้อผิดพลาด</h3>
+                <p id="errorMessage"></p>
+                <button class="btn-reset" onclick="resetPage()">
+                    ลองใหม่อีกครั้ง
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Powered by YOLO AI Technology 🤖</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
