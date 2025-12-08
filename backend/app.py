@@ -1,11 +1,3 @@
-from flask import Flask, request, jsonify, send_file
-from flask_cors import CORS
-import cv2
-import numpy as np
-from ultralytics import YOLO
-import os
-import base64
-from io import BytesIO
 
 # สร้าง Flask App
 app = Flask(__name__)
